@@ -1,0 +1,7 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT: Oh, that's fine. Hi, I'm calling to get a refill on my blood pressure medication - lisinopril 10mg?
+AGENT: Orthopedics, part of pretty good AI. Am I speaking with Sarah?
+PATIENT: No, I think you might have the wrong person - my name is Michael Chen. And I'm not sure I reached the right department either, I was calling about a medication refill?
+AGENT: I may have the wrong chart, I can't proceed further right now but I can make sure our Clinic support team follows up with you.
+PATIENT: Oh okay, sure. Can you make sure they call me back today? I'm running low on my medication and I need to get it refilled pretty soon.

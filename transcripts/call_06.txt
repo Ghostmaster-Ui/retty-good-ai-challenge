@@ -1,0 +1,13 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes, but Espanol.
+PATIENT: Hi, yeah, I'm calling because I just... I don't know, I've been feeling really unwell and I need to come in and see somebody.
+AGENT: Pivot Point Orthopedics part of pretty good AI. Am I speaking with Sarah?
+PATIENT: Um, no, my name's not Sarah. I'm the one calling in - I'm the patient. I just need to make an appointment because I haven't been feeling well.
+AGENT: Please tell me your date of birth.
+PATIENT: Sure, it's March 15th, 1985.
+AGENT: Let me check that again. Please tell me your full name.
+PATIENT: It's, um, Jamie Henderson.
+AGENT: Please.
+PATIENT: Sorry, can you repeat that? I didn't quite catch what you said.
+AGENT: Please tell me your full name, first and last, and your date of birth.
+PATIENT: Sure, it's Jamie Henderson, and my date of birth is March 15th, 1985.

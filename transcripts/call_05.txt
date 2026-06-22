@@ -1,0 +1,9 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT: Oh, okay, that's fine. Hi, I'm calling to schedule an appointment with Dr. — um, whoever's available?
+AGENT: Part of pretty good. AI. Am I speaking with Sarah?
+PATIENT: No, this is Michael. Michael Thompson. I need to schedule an appointment sometime soon.
+AGENT: Please provide your date of birth. Please provide your date of birth.
+PATIENT: Sure, it's March 15th, 1982.
+AGENT: Please spell your first, and last name for me,
+PATIENT: It's M-I-C-H-A-E-L, and Thompson is T-H-O-M-P-S-O-N.

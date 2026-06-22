@@ -1,0 +1,11 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT: Oh, okay, that's fine. Hi, I just had a quick question about your office hours and whether you guys take Blue Cross insurance?
+AGENT: Part of pretty good. AI. Am I speaking with Sarah?
+PATIENT: No, I think you might have me mixed up - I'm just a patient calling in. Can you help me with my questions about office hours and insurance?
+AGENT: I can help with office hours and insurance. Let me check the insurance side for you. Something's not right. I can't pull up the insurance details until we verify the patient first.
+PATIENT: Oh sure, that makes sense. My name is Sarah Johnson, date of birth March 15, 1985.
+AGENT: If you want.
+PATIENT: Sorry, I'm not sure I understood that - did you need any other information from me to look up my account?
+AGENT: Please tell me your full name and date of birth.
+PATIENT: Sure, it's Sarah Johnson, and my date of birth is March 15th, 1985.

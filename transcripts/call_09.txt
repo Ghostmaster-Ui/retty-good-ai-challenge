@@ -1,0 +1,13 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT: Hi, yes, I'm calling because I'm having some chest pain and I was hoping to get seen today if at all possible.
+AGENT: 6, part of a pretty good AI. Am I speaking with Sarah?
+PATIENT: No, this isn't Sarah - my name is Michael. I really need to be seen today, the chest pain is making me pretty anxious.
+AGENT: I can connect you to our patient support team. However, I'm a pretty good Ai and can do many of the things in operator can.
+PATIENT: Okay, sure, let's try that. Can you help me get a same-day appointment? The pain's been going on for a couple hours now.
+AGENT: Be serious.
+PATIENT: I am being serious - I'm having chest pain and I need to see a doctor today. Can you please help me schedule an appointment as soon as possible?
+AGENT: Get this in front of our Clinic support team right away. Connecting you to a representative
+PATIENT: Thank you, I appreciate it. I'll hold.
+AGENT: Hello, you've reached the pretty good. AI test line, goodbye.
+PATIENT: Oh - wait, I think I got transferred to the wrong place. I'm a patient with chest pain trying to schedule a same-day appointment. Can anyone help me?

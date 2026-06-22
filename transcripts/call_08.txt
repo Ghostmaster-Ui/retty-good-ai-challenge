@@ -1,0 +1,17 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT: Oh sure, that's fine. Hi, can I schedule an appointment?
+AGENT: Orthopedics, part of pretty good AI. Am I speaking with Sarah?
+PATIENT: No, I think you might have me confused - I'm just calling to make an appointment. Is this the doctor's office?
+AGENT: Provide your date of birth.
+PATIENT: It's March 15th, 1978. But actually, wait - can you tell me first what doctors are available? And also, do you take Blue Cross insurance?
+AGENT: 1 moment, please provide your full name and date of birth.
+PATIENT: It's John Miller, March 15th 1978. But actually - do I need a referral for orthopedics, and also how long is the wait usually?
+AGENT: The color is asking for referral requirements, which triggers the identification abort flow.
+PATIENT: Wait, sorry, what does that mean? Am I still getting an appointment or not?
+AGENT: I can help with that.
+PATIENT: Oh good! So do you take Blue Cross, and also what's the earliest appointment available? And actually, is the doctor accepting new patients?
+AGENT: Please provide your date of birth.
+PATIENT: March 15th, 1978 - but wait, do I need to come in person or can this be a telehealth visit? And is there parking available at the office?
+AGENT: Please provide your full name and date of birth.
+PATIENT: John Miller, March 15th 1978. Oh, and actually - do you have evening appointments? Because I work during the day and also, is there a copay I should know about?

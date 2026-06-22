@@ -1,0 +1,11 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT: Oh, that's fine. Hi, I'm calling because I need to reschedule an appointment I have coming up.
+AGENT: Part of pretty good. AI. Am I speaking with Sarah?
+PATIENT: No, my name is actually Jamie. I have an appointment on Tuesday at 2pm that I need to move to a different time.
+AGENT: Please tell me your date of birth.
+PATIENT: Sure, it's March 15th, 1985.
+AGENT: Please tell me your last name. Please tell me your last name.
+PATIENT: It's Henderson. Jamie Henderson.
+AGENT: I have your name as Jamie Henderson and your day of birth as March 15th 1985. Is that correct?
+PATIENT: Yes, that's correct!

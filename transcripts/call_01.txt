@@ -1,0 +1,7 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes, but Espanol.
+PATIENT: Hi, yes, I'm calling to reschedule an appointment I have for Tuesday at 2pm. Can someone help me with that?
+AGENT: Pivot Point Orthopedics part of pretty good. A
+PATIENT: Hi there! Yes, I'm calling about rescheduling my appointment - I have one scheduled for Tuesday at 2pm and I need to move it to a different time. Can you help me with that?
+AGENT: Can I get you to a representative please? Wait hello you've reached the pretty good. AI test line goodbye.
+PATIENT: Oh wait, hello? Don't hang up - I just need to reschedule my appointment real quick, it'll only take a second!

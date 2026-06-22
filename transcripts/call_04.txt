@@ -1,0 +1,7 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT: Hi, yeah, I need to cancel an appointment I have scheduled.
+AGENT: Orthopedics, part of pretty good. AI.
+PATIENT: Okay, um, I actually have been waiting three weeks for this appointment and I'm pretty frustrated - can you just cancel it for me?
+AGENT: Please tell me your date of birth.
+PATIENT: It's March 15th, 1978.

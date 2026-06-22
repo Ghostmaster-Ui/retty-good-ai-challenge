@@ -1,0 +1,21 @@
+PATIENT: Hello, I am calling to schedule an appointment.
+AGENT: This call may be recorded for quality and training purposes, but Espanol.
+PATIENT: Hi, yes, I'm calling to find out if Dr. Smith is available? I'd like to schedule an appointment with him.
+AGENT: Part of pretty good. AI. Am I speaking with Sarah?
+PATIENT: No, I'm actually the patient calling in - I think you might have me confused with someone else. I'm just trying to find out about Dr. Smith's availability.
+AGENT: Please tell me your full name and date of birth. Please tell me your full name and date of birth.
+PATIENT: Oh sure, my name is John Johnson, and my date of birth is March 15th, 1980.
+AGENT: Check that for you. I have your name is John Johnson and your date of birth as March 15th 1980. Is that correct?
+PATIENT: Yes, that's correct!
+AGENT: 1 moment, do you want to use a phone number to look up your record? Or would you rather? I confirm your name and date of birth 1 more time.
+PATIENT: The phone number works for me, it's 555-234-5678.
+AGENT: I have your number is 555-234-5678. Is that correct? I have your number is 555-234-5678.
+PATIENT: Yes, that's right.
+AGENT: Let me look that up. I have John Johnson date of birth. March, 15th, 1980 and phone. Number 555,
+PATIENT: Okay, sounds good, take your time!
+AGENT: 67. Let me check that once more.
+PATIENT: Sure, no problem.
+AGENT: I can't.
+PATIENT: Oh, is everything okay? Were you able to pull up my record?
+AGENT: I'm still verifying it.
+PATIENT: Oh okay, no worries, I'll wait.
